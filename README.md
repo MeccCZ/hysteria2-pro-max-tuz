@@ -29,13 +29,13 @@ Root доступ
 ## Быстрая установка﻿
 
 bash
-wget -N --no-check-certificate https://raw.githubusercontent.com/MeccCZ/hysteria2-pro-max-tuz/main/hysteria2-install.sh
+wget -N --no-check-certificate https://raw.githubusercontent.com/stixmill/hysteria2-pro-max-tuz/main/hysteria2-install.sh
 chmod +x hysteria2-install.sh
 ./hysteria2-install.sh
 Или одной командой:
 
 bash
-bash <(curl -fsSL https://raw.githubusercontent.com/MeccCZ/hysteria2-pro-max-tuz/main/hysteria2-install.sh)
+bash <(curl -fsSL https://raw.githubusercontent.com/stixmill/hysteria2-pro-max-tuz/main/hysteria2-install.sh)
 ## Использование﻿
 
 ### Интерактивное меню﻿
@@ -81,29 +81,39 @@ bash
 
 После установки будут созданы:
 
-text
 /etc/hysteria/
+
 ├── config.yaml          # Основной конфиг сервера
+
 ├── cert.crt             # SSL сертификат
+
 ├── private.key          # Приватный ключ
+
 ├── users.txt            # Список паролей пользователей
+
 ├── obfs_password.txt    # Пароль обфускации
+
 └── server_info.txt      # Информация о сервере
+
 /root/
+
 ├── hysteria2_user1.txt  # Конфиг первого пользователя
+
 ├── hysteria2_username.txt # Конфиги других пользователей
+
 └── ...
+
 ## Настройка клиентов﻿
 
 ### Android﻿
 
-Установите Hiddify или v2rayNG
+Установите Exclave(https://github.com/ExclaveNetwork/Exclave/releases), Hiddify или v2rayNG
 
 Отсканируйте QR-код или вставьте строку подключения из файла /root/hysteria2_username.txt
 
 ### iOS﻿
 
-Установите Shadowrocket или Stash
+Установите V2BOX(предпочтительно), Shadowrocket или Stash
 
 Отсканируйте QR-код или вставьте строку подключения
 
@@ -185,6 +195,7 @@ bash
 bash
 cp ~/users_backup.txt /etc/hysteria/users.txt
 systemctl restart hysteria-server
+
 ## Безопасность﻿
 
 ⚠️ Скрипт генерирует самоподписанные сертификаты (allowInsecure=true)
@@ -205,7 +216,7 @@ MIT License - свободно используйте и модифицируй�
 
 📖 Документация Hysteria 2: https://v2.hysteria.network/
 
-🐛 Issues: https://github.com/MeccCZ/hysteria2-install/issues
+🐛 Issues: https://github.com/stixmill/hysteria2-install/issues
 
 💬 Telegram: [ваш канал]
 
